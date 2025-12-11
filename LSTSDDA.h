@@ -1,0 +1,6 @@
+#ifndef LSTSDDA_H_INCLUDED
+#define LSTSDDA_H_INCLUDED
+
+#include "LSTCHR.h"
+
+#endif // LSTSDDA_H_INCLUDED
